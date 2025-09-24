@@ -1,0 +1,13 @@
+{
+  "learned_questions": [],
+  "observed_interactions": [],
+  "network_logs": [],
+  "failed_attempts": [
+    {
+      "timestamp": "2025-09-19T07:12:24.357388",
+      "question": "Have you been previously employed with GoHealth Urgent Care?",
+      "attempted_action": "unknown",
+      "error": "No matching action found"
+    }
+  ]
+}

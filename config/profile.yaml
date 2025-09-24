@@ -1,0 +1,24 @@
+# config/profile.yaml
+email: "maryalaharshitha2004@gmail.com"
+password: "Harshu2004@"            # ⚠️ Consider moving this to .env (see note below)
+
+first_name: "Maryala"
+last_name: "Harshitha" 
+family_name: "Maryala"              # if your surname is different, change here
+first_name_local: ""               # leave empty or remove if not needed
+
+address_line_1: "Flat no:101"
+address_line_2: "VLR Residency"
+address_line_3: "Srinivasa Nagar"
+address_city: "Siddipet"
+address_state: "Telangana"
+address_postal_code: "502103"
+
+phone_number: "8885120339"
+
+# Use forward slashes or double-escape backslashes. Keep it absolute.
+resume_path: "D:/Harshitha/Resumes/HARSHITHA_MARYALA.pdf"
+
+# Optional sections (often filled from resume). Leave empty or remove.
+education: []
+experience: []
